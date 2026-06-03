@@ -1,0 +1,34 @@
+<div class="card calculadora">
+
+    <h2>Factorial de un número</h2>
+
+    <label>Ingrese un número</label>
+
+    <input
+        pInputText
+        type="number"
+        [(ngModel)]="numero">
+
+    <br><br>
+
+    <button
+        pButton
+        label="Calcular Factorial"
+        (click)="calcularFactorial()">
+    </button>
+
+    <div class="resultado">
+
+        <p>
+            <strong>Procedimiento:</strong>
+            {{ procedimiento }}
+        </p>
+
+        <p>
+            <strong>Resultado:</strong>
+            {{ resultado }}
+        </p>
+
+    </div>
+
+</div>

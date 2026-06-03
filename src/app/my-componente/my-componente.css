@@ -1,0 +1,72 @@
+:root{
+    --concerto: #D7D7D6;
+    --cloudy-sky: #B7B8BB;
+    --cinereous: #A08A81;
+    --alaska-gray: #595D66;
+    --blue-anthracite: #272B36;
+}
+
+body{
+    background: var(--concerto);
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenedor{
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.encabezado{
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.encabezado h1{
+    color: var(--blue-anthracite);
+    margin-bottom: 10px;
+}
+
+.encabezado p{
+    color: var(--alaska-gray);
+}
+
+.menu{
+    background: var(--blue-anthracite);
+    border-radius: 16px;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,.15);
+}
+
+.menu a{
+    text-decoration: none;
+    color: var(--concerto);
+    padding: 12px 24px;
+    border-radius: 10px;
+    transition: all .3s ease;
+    font-weight: 600;
+}
+
+.menu a:hover{
+    background: var(--alaska-gray);
+    transform: translateY(-2px);
+}
+
+.activo{
+    background: var(--cinereous);
+    color: white !important;
+}
+
+.contenido{
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.1);
+}

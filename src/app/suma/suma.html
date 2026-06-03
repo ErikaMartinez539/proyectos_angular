@@ -1,0 +1,43 @@
+<div class="card calculadora">
+
+    <h2>Suma de dos números</h2>
+
+    <div class="campo">
+
+        <label>Número 1</label>
+
+        <p-iconfield>
+            <p-inputicon class="pi pi-calculator"></p-inputicon>
+            <input
+                pInputText
+                type="number"
+                [(ngModel)]="numero1">
+        </p-iconfield>
+
+    </div>
+
+    <div class="campo">
+
+        <label>Número 2</label>
+
+        <p-iconfield>
+            <p-inputicon class="pi pi-calculator"></p-inputicon>
+            <input
+                pInputText
+                type="number"
+                [(ngModel)]="numero2">
+        </p-iconfield>
+
+    </div>
+
+    <button
+        pButton
+        label="Calcular Suma"
+        (click)="sumar()">
+    </button>
+
+    <div class="resultado">
+        Resultado: {{ resultado }}
+    </div>
+
+</div>

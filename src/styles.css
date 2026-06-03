@@ -1,1 +1,70 @@
-/* You can add global styles to this file, and also import other style files */
+@import "primeicons/primeicons.css";
+
+:root{
+    --concerto: #D7D7D6;
+    --cloudy-sky: #B7B8BB;
+    --cinereous: #A08A81;
+    --alaska-gray: #595D66;
+    --blue-anthracite: #272B36;
+}
+
+.calculadora{
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 30px;
+
+    background: white;
+    border-radius: 16px;
+
+    border-top: 6px solid var(--cinereous);
+
+    box-shadow: 0 6px 20px rgba(0,0,0,.10);
+}
+
+.calculadora h2{
+    text-align: center;
+    color: var(--blue-anthracite);
+    margin-bottom: 25px;
+}
+
+.campo{
+    margin-bottom: 20px;
+}
+
+.campo label,
+label{
+    display: block;
+    margin-bottom: 8px;
+    color: var(--alaska-gray);
+    font-weight: 600;
+}
+
+.resultado{
+    margin-top: 25px;
+    padding: 15px;
+
+    background: var(--concerto);
+
+    border-left: 5px solid var(--cinereous);
+
+    border-radius: 10px;
+
+    color: var(--blue-anthracite);
+
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.p-button{
+    background: #272B36 !important;
+    border-color: #272B36 !important;
+}
+
+.p-button:hover{
+    background: #595D66 !important;
+    border-color: #595D66 !important;
+}
+
+.p-inputtext:focus{
+    border-color: #A08A81 !important;
+}
